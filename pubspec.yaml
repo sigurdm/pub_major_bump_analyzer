@@ -1,0 +1,19 @@
+name: pub_major_bump_analyzer
+description: Empirical analyzer for major version bumps and deprecation safety across pub.dev packages.
+version: 1.0.0
+repository: https://github.com/sigurdm/pub_major_bump_analyzer
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  analyzer: ^7.0.0
+  args: ^2.5.0
+  http: ^1.2.0
+  pool: ^1.5.1
+  pub_semver: ^2.1.4
+  tar: ^1.0.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
